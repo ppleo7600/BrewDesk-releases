@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>7. 카드 결제 준비 · Stripe 연결 · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>7. 카드 결제 준비 · Stripe 연결 · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="메뉴">☰</button>
@@ -55,7 +55,7 @@
     <h3><span class="n">7</span>카드 결제 준비 · Stripe 연결</h3>
     <p class="intro">카드 · QR · 온라인 주문 결제를 받으려면 매장 이름으로 된 Stripe 계정을 BrewDesk 에 <b>한 번</b> 연결합니다. 입력은 보통 15분이고, Stripe 검토가 걸리면 영업일 1~2일 걸립니다. 결제 대금은 BrewDesk 를 거치지 않고 매장 Stripe 계정으로 바로 들어갑니다.</p>
     <div class="activate"><div class="h">한눈에 4단계</div><p>① 서류 챙기기 → ② POS <code>Settings › Payments</code> 맨 아래 <b>Payment providers</b>(결제사 연동)에서 <b>Stripe</b> 누르기 → ③ <b>Connect Stripe</b> 누르고 Stripe 화면에 사장님이 직접 입력 → ④ 돌아와서 <b>Connected</b>(연결됨) 확인</p></div>
-    <div class="tip"><b>Stripe 계정은 사장님 것입니다.</b> 설치를 도와준 판매자(총판)가 있어도 사장님 본인 정보 · 매장 계좌로 만듭니다. 대표(Owner) 로그인으로 메인 POS 에서 합니다. 사장님 앱(휴대폰)에서는 연결할 수 없습니다.</div>
+    <div class="tip"><b>Stripe 계정은 사장님 것입니다.</b> 설치를 도와준 판매자(총판)가 있어도 사장님 본인 정보 · 매장 계좌로 만듭니다. 오너(Owner) 로그인으로 메인 POS 에서 합니다. 사장님 앱(휴대폰)에서는 연결할 수 없습니다.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-prepare">① 시작 전에 챙길 것 (싱가포르 기준)</h3>
     <div class="activate"><div class="h">먼저 매장 나라 · 이름 확인 — 나라는 연결 뒤에 못 바꿉니다</div><p><code>Settings › Store Info</code> 에서 <b>Country</b>(나라) · 주소 · <b>Store Name</b>(매장 이름)이 실제와 같은지 봅니다. Stripe 계정의 나라는 처음 연결할 때 이 값으로 고정됩니다.</p></div>
@@ -72,15 +72,15 @@
     <div class="tip"><b>대표자가 아닌 사람이 입력하면</b> Stripe 가 CEO · Director 가 서명한 위임장(Letter of Authority, 12개월 이내)을 따로 요구합니다. 사장님이 직접 하시는 것이 가장 빠릅니다.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-steps">②③ 연결하기</h3>
-    <figure class="shot"><img src="../img/c30-v2-providers.png" alt="Settings Payments 의 Payment providers — Stripe Not connected" loading="lazy"><figcaption><b>Settings › Payments › Payment providers</b>(결제사 연동) — Stripe 줄의 <b>Not connected</b>(연결 안 됨)</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-providers.png" alt="Settings Payments 의 Payment providers — Stripe Not connected" loading="lazy" width="1568" height="509"><figcaption><b>Settings › Payments › Payment providers</b>(결제사 연동) — Stripe 줄의 <b>Not connected</b>(연결 안 됨)</figcaption></figure>
     <ol class="steps">
       <li>메인 POS 에서 <code>Settings › Payments</code> 를 열고 맨 아래 <b>Payment providers</b> 의 <b>Stripe</b> 줄을 누릅니다.</li>
     </ol>
-    <figure class="shot"><img src="../img/c30-v2-modal-connect.png" alt="Stripe 창 — Connect Stripe 버튼" loading="lazy"><figcaption><b>Stripe 창 (연결 전)</b> — 아래 초록 <b>Connect Stripe</b>(Stripe 연결) 버튼</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-modal-connect.png" alt="Stripe 창 — Connect Stripe 버튼" loading="lazy" width="480" height="406"><figcaption><b>Stripe 창 (연결 전)</b> — 아래 초록 <b>Connect Stripe</b>(Stripe 연결) 버튼</figcaption></figure>
     <ol class="steps" start="2">
       <li><b>Connect Stripe</b> 를 누릅니다. Stripe 가입 페이지가 열립니다.</li>
     </ol>
-    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Stripe 가입 첫 페이지" loading="lazy"><figcaption><b>Stripe 가입 첫 페이지</b>① 사장님 이메일이 미리 채워진 <b>Email address</b> · ② <b>Continue</b></figcaption></figure>
+    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Stripe 가입 첫 페이지" loading="lazy" width="1700" height="1195"><figcaption><b>Stripe 가입 첫 페이지</b>① 사장님 이메일이 미리 채워진 <b>Email address</b> · ② <b>Continue</b></figcaption></figure>
     <ol class="steps" start="3">
       <li><b>Email address</b> 가 사장님 이메일인지 보고 <b>Continue</b>. 휴대폰 · 이메일로 온 인증 코드를 넣습니다.</li>
       <li>Stripe 가 묻는 순서대로 입력합니다 — <b>UEN · 사업 정보</b> → <b>대표자 본인 확인</b>(Singpass) → 법인이면 <b>소유자 · 이사</b> 확인 → <b>정산 계좌</b>.</li>
@@ -88,7 +88,7 @@
     </ol>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-status">④ 끝났는지 확인</h3>
-    <figure class="shot"><img src="../img/c30-v2-modal-connected.png" alt="Stripe 창 — Connected, Charges Enabled, Onboarding Complete" loading="lazy"><figcaption><b>연결 완료</b> — 위 <b>Connected</b>(연결됨) · <b>Charges</b> <b>Enabled</b> · <b>Onboarding</b> <b>Complete</b> (계정 번호는 예시)</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-modal-connected.png" alt="Stripe 창 — Connected, Charges Enabled, Onboarding Complete" loading="lazy" width="480" height="506"><figcaption><b>연결 완료</b> — 위 <b>Connected</b>(연결됨) · <b>Charges</b> <b>Enabled</b> · <b>Onboarding</b> <b>Complete</b> (계정 번호는 예시)</figcaption></figure>
     <ul>
       <li>Stripe 줄이 <b>Connected</b>(연결됨)이면 끝입니다. 매장 이메일로 <b>Stripe connected</b> 메일이 한 번 갑니다. 이 창의 <b>Charges</b> 는 「결제 받기」 상태라는 뜻입니다(수수료가 아닙니다).</li>
       <li>계속 <b>Not connected</b> 이면 아직 끝나지 않았거나 Stripe 검토 중입니다. 아래 <a href="#c30-stuck">막힐 때</a>를 보세요.</li>
@@ -137,7 +137,7 @@
     <p>Stripe 창 아래의 <b>Disconnect</b>(연결 해제)를 누르고 확인하면 Stripe 연결 계정이 삭제되어 Stripe 카드 · QR 결제가 바로 멈춥니다(현금 · 기록용 카드는 그대로 됩니다). 사장님 앱으로 결제 실패 알림이 갑니다. 나라가 틀려 다시 연결해야 하는 경우에만, 영업 중이 아닐 때 하십시오.</p>
   </div>
 <div class="endblock"><div class="eb"><h4>관련 문서</h4><ul><li><a href="c11.html">18. QR 코드 주문</a></li><li><a href="c24.html">21. 설치 준비물 &amp; 네트워크</a></li><li><a href="c7.html">8. 결제 받기</a></li></ul></div><div class="eb"><h4>도움이 더 필요하신가요?</h4><ul><li><a href="c22.html">27. 문제 해결 &amp; 지원</a></li><li><a href="c28.html">28. 자주 묻는 질문</a></li><li><a href="c26.html">29. 용어집</a></li></ul><p>앱 설정 › 지원(Support)에서 문의 티켓을 보낼 수 있습니다.</p></div></div><div class="pager"><a href="c5.html"><small>← 이전</small>6. 주문 받기</a><a class="nx" href="c7.html"><small>다음 →</small>8. 결제 받기</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>

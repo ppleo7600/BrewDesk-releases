@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>7. Configurar pagos con tarjeta · Conectar Stripe · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>7. Configurar pagos con tarjeta · Conectar Stripe · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="Menú">☰</button>
@@ -85,11 +85,11 @@
     <div class="tip"><b>No haga lo siguiente</b><br>① Crear la cuenta de Stripe con los datos o el correo de otra empresa o de otra persona: los pagos y la titularidad de la cuenta pasarían a ser suyos.<br>② Cambiar el país de la tienda después de conectar.<br>③ Desactivar el interruptor de conexión y pulsar <b>Disconnect</b> (Desconectar) solo para probar: los pagos con tarjeta se detienen de inmediato.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-steps">Pasos</h3>
-    <figure class="shot"><img src="../img/c30-connect-card.png" alt="Tarjeta Stripe Connect en Settings Payments, antes de conectar" loading="lazy"><figcaption><b>Settings › Payments — tarjeta Stripe Connect (antes de conectar)</b>El estado <b>Card Payments Locked</b> (Pagos con tarjeta bloqueados) y el interruptor a la derecha (desactivado).</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-connect-card.png" alt="Tarjeta Stripe Connect en Settings Payments, antes de conectar" loading="lazy" width="1700" height="446"><figcaption><b>Settings › Payments — tarjeta Stripe Connect (antes de conectar)</b>El estado <b>Card Payments Locked</b> (Pagos con tarjeta bloqueados) y el interruptor a la derecha (desactivado).</figcaption></figure>
     <ol class="steps">
       <li>En BrewDesk, abra <code>Settings › Payments</code> y active el interruptor de la tarjeta <b>Stripe Connect</b>, más abajo. Se abre la página de registro de Stripe.</li>
     </ol>
-    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Primera página de registro de Stripe" loading="lazy"><figcaption><b>Primera página de registro de Stripe</b>① <b>Email address</b> (Correo electrónico), ya completado con su correo · ② <b>Continue</b> (Continuar)</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Primera página de registro de Stripe" loading="lazy" width="1700" height="1195"><figcaption><b>Primera página de registro de Stripe</b>① <b>Email address</b> (Correo electrónico), ya completado con su correo · ② <b>Continue</b> (Continuar)</figcaption></figure>
     <ol class="steps" start="2">
       <li>Compruebe que <b>Email address</b> (Correo electrónico) sea su propio correo y pulse <b>Continue</b> (Continuar). Si ya tiene una cuenta de Stripe, inicie sesión en ella; si no, cree una allí. Ingrese los códigos de verificación enviados por correo o teléfono y resuelva la comprobación contra bots (elegir imágenes) si aparece.</li>
     </ol>
@@ -109,7 +109,7 @@
     <div class="tip"><b>Cuando la conexión se completa</b>, se envía una vez un aviso <b>Stripe connected</b> al correo de la tienda. Una vez conectada, el método de pago <b>Card (Record Only)</b> (Tarjeta (solo registro)), que solo registra cobros, queda inactivo como "Superseded by Stripe": Stripe tiene prioridad; no es una falla.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-status">Cómo leer el estado de la conexión</h3>
-    <figure class="shot"><img src="../img/c30-status-enabled.png" alt="Charges Enabled, Onboarding Complete" loading="lazy"><figcaption><b>Conectada</b>① estado <b>Enabled</b> (Habilitado) y el interruptor activado · ② <b>Charges</b> (Cargos): Enabled · ③ <b>Onboarding</b> (Configuración inicial): Complete</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-status-enabled.png" alt="Charges Enabled, Onboarding Complete" loading="lazy" width="1700" height="503"><figcaption><b>Conectada</b>① estado <b>Enabled</b> (Habilitado) y el interruptor activado · ② <b>Charges</b> (Cargos): Enabled · ③ <b>Onboarding</b> (Configuración inicial): Complete</figcaption></figure>
     <ul>
       <li>Cuando el interruptor está activado, <b>Charges</b> (Cargos) muestra <b>Enabled</b> (Habilitado) y <b>Onboarding</b> (Configuración inicial) muestra <b>Complete</b> (Completo), ha terminado. Se pueden aceptar pagos con tarjeta y pagos con tarjeta de pedidos en línea. En los países donde funcionan los lectores de tarjetas, continúe conectando un lector siguiendo <a href="c24.html#c24-card">Terminales de tarjeta</a>.</li>
       <li>Si el interruptor está desactivado y la tarjeta dice <b>Card Payments Locked</b> (Pagos con tarjeta bloqueados), la conexión no está terminada o hay documentos en revisión. Si Stripe necesita más documentos, lo que hace falta se indica en el correo de Stripe o en su panel de Stripe. Revise su bandeja de entrada, envíe los documentos y luego vuelva a activar el interruptor para continuar. Suele tardar unos minutos, o de 1 a 2 días hábiles si hace falta una revisión.</li>
@@ -133,7 +133,7 @@
     <p>Al desactivar el interruptor en una tarjeta conectada se abre la confirmación <b>Disconnect Stripe?</b> (¿Desconectar Stripe?). Pulsar <b>Disconnect</b> (Desconectar) allí elimina la cuenta conectada de Stripe y detiene de inmediato los pagos con tarjeta (el efectivo sigue funcionando). Solo el propietario puede hacerlo. Hágalo únicamente cuando el país esté mal y haya que volver a conectar la cuenta, y fuera del horario de atención. Puede volver a conectar en cualquier momento.</p>
   </div>
 <div class="endblock"><div class="eb"><h4>Temas relacionados</h4><ul><li><a href="c24.html">21. Equipos y red</a></li><li><a href="c11.html">18. Pedidos con código QR</a></li><li><a href="c7.html">8. Cobrar</a></li></ul></div><div class="eb"><h4>¿Necesita más ayuda?</h4><ul><li><a href="c22.html">27. Solución de problemas y soporte</a></li><li><a href="c28.html">28. Preguntas frecuentes</a></li><li><a href="c26.html">29. Glosario</a></li></ul><p>Puede enviar un ticket de soporte desde la app en Settings › Support.</p></div></div><div class="pager"><a href="c5.html"><small>← Anterior</small>6. Tomar pedidos</a><a class="nx" href="c7.html"><small>Siguiente →</small>8. Cobrar</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>

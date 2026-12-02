@@ -217,6 +217,8 @@ header.hero .brand .logo{width:44px;height:44px;border-radius:11px}
 .plan.free{background:#EEF1EF;color:#5C6B64;border-color:#D5DBD7}
 /* ── 휴대폰 세로 스크린샷(사장님 앱 등): 이미지만 좁게, figcaption 은 본문 폭 그대로 ── */
 .shot.phone img{max-width:340px;margin:0 auto;display:block}
+/* ── 본문 그림 칸을 미리 잡는다(img width/height = add_img_dims) — 늦게 뜨는 사진이 #앵커 위치를 밀지 않게 ── */
+.wrap img[width][height]{height:auto}
 /* ── 영상 카드 격자(가벼운 유튜브 임베드: 썸네일만 → 누르면 iframe) ── */
 .vbox .vlabel{margin:14px 0 2px;font-weight:800;font-size:14px;color:var(--green)}
 .vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:10px 0 16px}

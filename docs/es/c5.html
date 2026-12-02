@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>6. Tomar pedidos · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>6. Tomar pedidos · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="Menú">☰</button>
@@ -20,6 +20,7 @@
 <a class="sub" href="#c5-hold"><span class="num">6.1</span>Poner un pedido en espera</a>
 <a class="sub" href="#c5-tablemap"><span class="num">6.2</span>Crear su mapa de mesas</a>
 <a class="sub" href="#c5-move"><span class="num">6.3</span>Mover y unir mesas</a>
+<a class="sub" href="#c5-combine"><span class="num">6.4</span>Combinar mesas para un grupo grande</a>
 <a href="c30.html" class=""><span class="num">7</span>Configurar pagos con tarjeta · Conectar Stripe</a>
 <a href="c7.html" class=""><span class="num">8</span>Cobrar</a>
 <a href="c8.html" class=""><span class="num">9</span>Descuentos y promociones</a>
@@ -49,17 +50,19 @@
 <div class="main"><div class="wrap">  <div class="chap" id="c5">
     <h3><span class="n">6</span>Tomar pedidos</h3>
     <p class="intro">Esta es la tarea principal: tomar un pedido. Funciona un poco distinto en las tiendas de mostrador y en las de mesas. Encuentre su caso a continuación.</p>
-    <figure class="shot"><img src="../img/02-pos.png" alt="Pantalla de pedidos" loading="lazy"><figcaption><b>Pantalla de pedidos</b>① menú: toque los productos para agregarlos  ·  ② pedido actual  ·  ③ Hold (dejar el pedido en espera)  ·  ④ Pay Now</figcaption></figure>
-    <figure class="shot"><img src="../img/92-pos-cart.png" alt="Un pedido con productos" loading="lazy"><figcaption><b>Un pedido con productos</b>① tarjeta del producto (contador de cantidad)  ·  ② productos en Current Order  ·  ③ Hold  ·  ④ Disc  ·  ⑤ Pay Now</figcaption></figure>
-    <figure class="shot"><img src="../img/95-pos-options.png" alt="Ventana de opciones" loading="lazy"><figcaption><b>Ventana de opciones</b>① Dine-in / Takeaway  ·  ② Milk Choice — REQUIRED  ·  ③ opciones (con precio adicional)  ·  ④ cantidad  ·  ⑤ Add to Order</figcaption></figure>
+    <figure class="shot"><img src="../img/02-pos.png" alt="Pantalla de pedidos" loading="lazy" width="1700" height="1062"><figcaption><b>Pantalla de pedidos</b>① menú: toque los productos para agregarlos  ·  ② pedido actual  ·  ③ Hold (dejar el pedido en espera)  ·  ④ Pay Now</figcaption></figure>
+    <figure class="shot"><img src="../img/92-pos-cart.png" alt="Un pedido con productos" loading="lazy" width="1700" height="1062"><figcaption><b>Un pedido con productos</b>① tarjeta del producto (contador de cantidad)  ·  ② productos en Current Order  ·  ③ Hold  ·  ④ Disc  ·  ⑤ Pay Now</figcaption></figure>
+    <figure class="shot"><img src="../img/95-pos-options.png" alt="Ventana de opciones" loading="lazy" width="1700" height="1062"><figcaption><b>Ventana de opciones</b>① Dine-in / Takeaway  ·  ② Milk Choice — REQUIRED  ·  ③ opciones (con precio adicional)  ·  ④ cantidad  ·  ⑤ Add to Order</figcaption></figure>
     <ol class="steps">
       <li><b>Si atiende en un mostrador:</b> toque cada producto que quiere el cliente. Se agrega al pedido al costado de la pantalla.</li>
       <li>Toque el mismo producto otra vez para agregar más. El número aumenta.</li>
       <li>Cuando el pedido esté listo, toque <b>Pay Now</b> (Pagar ahora) para cobrar.</li>
     </ol>
-    <figure class="shot"><img src="../img/96-table-tap.png" alt="Después de tocar una mesa" loading="lazy"><figcaption><b>Después de tocar una mesa</b>① comensales + / −  ·  ② Start Order</figcaption></figure>
+    <figure class="shot"><img src="../img/96-table-tap.png" alt="Después de tocar una mesa" loading="lazy" width="1700" height="1062"><figcaption><b>Después de tocar una mesa</b>① comensales + / −  ·  ② Start Order  ·  ③ QR Print</figcaption></figure>
     <ol class="steps" start="4">
-      <li><b>Si atiende en mesas:</b> abra el <b>mapa de mesas</b> (un dibujo de su salón). Toque la mesa donde está sentado el cliente. Así empieza su pedido.</li>
+      <li><b>Si atiende en mesas:</b> abra el <b>mapa de mesas</b> (un dibujo de su salón). Toque la mesa donde está sentado el cliente. Se abre una ventana pequeña que muestra el nombre de la mesa, los asientos y la forma, por ejemplo "T1 · 4 seats · Square". Indique el número de comensales con <b>+</b> y <b>−</b> y toque <b>Start Order</b> (Iniciar pedido).</li>
+      <li>Si el complemento <b>Staff</b> (Personal) está activado y hay más de una persona para elegir, la ventana también le permite elegir quién atiende esta mesa. Quienes ya registraron su entrada aparecen como <b>On shift</b> (En turno). Los demás quedan plegados en <b>Not clocked in</b> (No fichado) con un conteo. Toque un nombre ahí y esa persona puede registrar su entrada con su propio PIN. Para agregar personas, vaya a <code>Settings › Staff Permissions</code>.</li>
+      <li>¿Quiere un código QR para la mesa? Toque <b>QR Print</b> (Imprimir QR) en la misma ventana. Imprime el QR de esa mesa.</li>
       <li>Agregue sus productos de la misma manera: toque cada uno.</li>
       <li>¿Necesita una nota especial para la cocina? Toque el producto y agregue una <b>nota del producto</b>, como "bien caliente" o "sin hielo".</li>
       <li>¿Necesita parar y volver más tarde? Toque <b>Hold</b> (Retener). El pedido se guarda. Puede volver a abrirlo cuando quiera (consulte "Poner un pedido en espera" más abajo).</li>
@@ -71,12 +74,12 @@
     <ol class="steps">
       <li>Mire la parte inferior del panel del pedido. Verá el botón <b>Hold</b> (Retener), justo al lado de <b>Disc</b> (descuento).</li>
     </ol>
-    <figure class="shot"><img src="../img/93-pos-hold.png" alt="Panel de pedidos en espera" loading="lazy"><figcaption><b>Panel Hold Orders</b>① Save to Hold  ·  ② lista Saved Held Orders</figcaption></figure>
+    <figure class="shot"><img src="../img/93-pos-hold.png" alt="Panel de pedidos en espera" loading="lazy" width="1700" height="1062"><figcaption><b>Panel Hold Orders</b>① Save to Hold  ·  ② lista Saved Held Orders</figcaption></figure>
     <ol class="steps" start="2">
       <li>Toque <b>Hold</b> (Retener). El pedido queda en espera <b>sin cobrar</b> a nadie. La pantalla se vacía para que pueda atender a la siguiente persona.</li>
       <li>En una mesa, el pedido en espera queda vinculado a esa mesa, así que es fácil volver a encontrarlo.</li>
     </ol>
-    <figure class="shot"><img src="../img/94-pos-hold-saved.png" alt="Un pedido en espera" loading="lazy"><figcaption><b>Un pedido en espera</b>① tarjeta del pedido en espera: tóquela para reabrirlo  ·  ② cerrar (X)</figcaption></figure>
+    <figure class="shot"><img src="../img/94-pos-hold-saved.png" alt="Un pedido en espera" loading="lazy" width="1700" height="1062"><figcaption><b>Un pedido en espera</b>① tarjeta del pedido en espera: tóquela para reabrirlo  ·  ② cerrar (X)</figcaption></figure>
     <ol class="steps" start="4">
       <li>Para recuperarlo, abra la <b>lista de pedidos en espera</b> y toque el pedido para <b>reanudarlo</b>.</li>
       <li>El pedido vuelve tal como lo dejó. Agregue más productos si quiere y continúe con <b>Pay Now</b> (Pagar ahora).</li>
@@ -87,12 +90,12 @@
     <p class="intro">Si atiende en mesas, el mapa de mesas es un pequeño dibujo de su salón. Toca una mesa para empezar el pedido de esa mesa. Se configura una sola vez. Así se dibuja.</p>
     <div class="activate"><div class="h">Dónde activarlo</div><p>El servicio a mesa está activado de forma predeterminada en los tipos de negocio Restaurante y Bar. En los demás, actívelo en <code>Settings › Add-ons › Tables</code> (accione el interruptor). El mapa de mesas solo aparece cuando el servicio a mesa está activado.</p></div>
     <p class="tip" style="margin-bottom:6px"><b>Antes de empezar:</b> asegúrese de que el servicio a mesa esté activado (consulte el recuadro de arriba).</p>
-    <figure class="shot"><img src="../img/31-tables-setup.png" alt="Configurar mesas (Settings › Add-ons › Tables)" loading="lazy"><figcaption><b>Configurar mesas (Settings › Add-ons › Tables)</b>① el menú Settings: aquí están todas las opciones  ·  ② elija Counter Mode o Table Mode</figcaption></figure>
-    <figure class="shot"><img src="../img/01-tablemap.png" alt="Mapa de mesas" loading="lazy"><figcaption><b>Mapa de mesas</b>① una mesa: tóquela para empezar un pedido para comer en el local  ·  ② botón Reservations  ·  ③ pestaña Scheduler. La barra lateral verde de la izquierda es su menú principal.</figcaption></figure><figure class="shot"><img src="../img/35-tableedit.png" alt="Editar una mesa" loading="lazy"><figcaption><b>Editar una mesa</b>① toque una mesa en el mapa  ·  ② nombre y asientos  ·  ③ forma, tamaño y color  ·  ④ Done</figcaption></figure>
+    <figure class="shot"><img src="../img/31-tables-setup.png" alt="Configurar mesas (Settings › Add-ons › Tables)" loading="lazy" width="1700" height="1062"><figcaption><b>Configurar mesas (Settings › Add-ons › Tables)</b>① el menú Settings: aquí están todas las opciones  ·  ② elija Counter Mode o Table Mode</figcaption></figure>
+    <figure class="shot"><img src="../img/01-tablemap.png" alt="Mapa de mesas" loading="lazy" width="1700" height="1062"><figcaption><b>Mapa de mesas</b>① una mesa: tóquela para empezar un pedido para comer en el local  ·  ② botón Reservations  ·  ③ pestaña Scheduler. La barra lateral verde de la izquierda es su menú principal.</figcaption></figure><figure class="shot"><img src="../img/35-tableedit.png" alt="Editar una mesa" loading="lazy" width="1700" height="1062"><figcaption><b>Editar una mesa</b>① toque una mesa en el mapa  ·  ② nombre y asientos  ·  ③ forma, tamaño y color  ·  ④ Done</figcaption></figure>
     <ol class="steps">
       <li>Abra el <b>Table Map</b> (Mapa de Mesas): toque <b>Tables</b> (Mesas) en la barra lateral izquierda. (Solo aparece cuando el servicio a mesa está activado).</li>
       <li>Toque el ícono de engranaje junto a la pestaña <b>Table Map</b> (Mapa de Mesas) de arriba (<b>Edit Layout</b> (Editar diseño)) para entrar en el editor. Si todavía no tiene mesas, también puede tocar el botón <b>Open Editor</b> (Abrir editor) en el centro de la pantalla. Aquí es donde crea su salón.</li>
-      <li>En la barra de herramientas de arriba, toque la forma que quiere agregar: <b>Round</b> (Redonda), <b>Square</b> (Cuadrada), <b>Rect</b> o <b>Wall</b> (Pared), además de <b>Counter</b> (Mostrador), <b>Door</b> (Puerta) y <b>WC</b>. Aparece una mesa (o elemento) nueva.</li>
+      <li>En la barra de herramientas de arriba, toque la forma que quiere agregar: <b>Round</b> (Redonda), <b>Square</b> (Cuadrada), <b>Rect</b> (Rect.) o <b>Wall</b> (Pared), además de <b>Counter</b> (Mostrador), <b>Door</b> (Puerta) y <b>WC</b>. Aparece una mesa (o elemento) nueva.</li>
       <li>Toque la mesa que agregó y se abrirá un panel de edición a la derecha. Defina su <b>Name</b> (como "T1" o "Patio 3"), el número de <b>Seats</b> (Asientos), la <b>Shape</b> (Forma), el <b>Size</b> (Tamaño) y el <b>Color</b>, y luego toque <b>Done</b> (Hecho). Verá cómo cambia la mesa a medida que elige.</li>
       <li>Arrastre la mesa hasta donde realmente está en su salón.</li>
       <li>Repita con cada mesa que tenga.</li>
@@ -110,7 +113,7 @@
       <li>Un pequeño recuadro pregunta <b>"Move T1 to T3?"</b>; toque <b>Move</b> (Mover). Todo el pedido pasa a la nueva mesa y la mesa anterior queda vacía. El nombre de la mesa no cambia.</li>
     </ol>
     <p class="sub"><b>Unir dos mesas ocupadas en una sola cuenta</b></p>
-    <figure class="shot"><img src="../img/49-table-merge.png" alt="Unir mesas" loading="lazy"><figcaption><b>Unir mesas</b>① título "Move T1 onto T2?": T1 soltada sobre T2  ·  ② toque "Merge" para combinar ambas en una sola cuenta  ·  ③ "Cancel" para cancelar. Al soltar sobre una mesa vacía aparece en su lugar un "Move" más simple.</figcaption></figure>
+    <figure class="shot"><img src="../img/49-table-merge.png" alt="Unir mesas" loading="lazy" width="1700" height="1062"><figcaption><b>Unir mesas</b>① título "Move T1 onto T2?": T1 soltada sobre T2  ·  ② toque "Merge" para combinar ambas en una sola cuenta  ·  ③ "Cancel" para cancelar. Al soltar sobre una mesa vacía aparece en su lugar un "Move" más simple.</figcaption></figure>
     <ol class="steps">
       <li><b>Mantenga pulsada</b> una mesa ocupada y luego <b>arrástrela</b> sobre <b>otra mesa ocupada</b>.</li>
       <li>El título del recuadro ahora dice <b>"Move T1 onto T2?"</b>, la opción <b>Move</b> (Mover) aparece en gris ("Move unavailable") y se muestra una tarjeta <b>Merge</b> (Unir): "T1 + T2 into one order on T2." Tóquela. Ambos pedidos pasan a ser una sola cuenta en la mesa sobre la que soltó, y la otra mesa queda vacía.</li>
@@ -120,9 +123,24 @@
     <p class="foot">Es bueno saberlo: soltar sobre una mesa <b>reservada</b> muestra primero una advertencia. Una cuenta unida conserva los descuentos de la mesa principal, y cada mesa sigue siendo un único pedido limpio.</p>
     <div class="tip"><b>¿Una mesa aparece ocupada pero no tiene pedido?</b> A veces se abre una mesa (por ejemplo, con un escaneo de QR) pero no se hace ningún pedido, y queda marcada como ocupada. Toque esa mesa en el mapa y BrewDesk le ofrecerá <b>liberarla</b> (dejarla vacía de nuevo) o <b>abrir</b> un pedido nuevo. Liberarla solo funciona cuando la mesa no tiene ningún pedido ni pago, así que nunca puede perder una venta real.</div>
 
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c5-combine">Combinar mesas para un grupo grande</h3>
+    <p class="intro">Un grupo grande necesita más de una mesa. Combínelas y compartirán un solo pedido. Requiere internet.</p>
+    <ol class="steps">
+      <li><b>Mantenga presionada</b> una mesa y luego <b>arrástrela</b> sobre otra mesa.</li>
+      <li>Un cuadro pregunta <b>"Combine T1+T2?"</b>. Toque <b>Combine · 6 seats</b> (el número es el total de asientos). También puede elegir <b>Move order</b> (Mover pedido) si solo quiere mover el pedido.</li>
+      <li>Las mesas comparten un solo pedido y se separan automáticamente después del pago. La mesa principal muestra una pequeña insignia de enlace. El pedido, los recibos y los tickets de cocina muestran el nombre combinado, como "T1+T2+T5+T7". En listas estrechas se muestra "T1 +3".</li>
+    </ol>
+    <p class="sub"><b>Sacar una mesa</b></p>
+    <ol class="steps">
+      <li><b>Mantenga presionada</b> esa mesa. Un cuadro pregunta <b>"Remove T2 from T1+T2+T5?"</b>. Toque <b>Remove T2</b>.</li>
+      <li>El pedido se queda en la mesa principal. La mesa retirada queda vacía.</li>
+      <li>La mesa principal no se puede retirar. Use <b>Separate all</b> (Separar todo) en su lugar. Si un grupo tiene solo dos mesas, mantener presionada una abre el cuadro para separarlas.</li>
+    </ol>
+    <div class="tip"><b>¿No puede combinar?</b> No se puede combinar una mesa mientras hay un pago en curso en ella. Tampoco se puede combinar sobre una mesa que ya tiene su propio pedido. Sin internet verá "Combining tables needs an internet connection."</div>
+
   </div>
 <div class="endblock"><div class="eb"><h4>Temas relacionados</h4><ul><li><a href="c23.html">5. Inicio rápido para el personal</a></li><li><a href="c30.html">7. Configurar pagos con tarjeta · Conectar Stripe</a></li></ul></div><div class="eb"><h4>¿Necesita más ayuda?</h4><ul><li><a href="c22.html">27. Solución de problemas y soporte</a></li><li><a href="c28.html">28. Preguntas frecuentes</a></li><li><a href="c26.html">29. Glosario</a></li></ul><p>Puede enviar un ticket de soporte desde la app en Settings › Support.</p></div></div><div class="pager"><a href="c23.html"><small>← Anterior</small>5. Inicio rápido para el personal</a><a class="nx" href="c30.html"><small>Siguiente →</small>7. Configurar pagos con tarjeta · Conectar Stripe</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>

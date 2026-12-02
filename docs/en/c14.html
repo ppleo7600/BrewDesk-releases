@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>23. Multiple devices &amp; reliability · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>23. Multiple devices &amp; reliability · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="Menu">☰</button>
@@ -51,7 +51,7 @@
 <div class="main"><div class="wrap">  <div class="chap" id="c14">
     <h3><span class="n">23</span>Multiple devices &amp; reliability</h3>
     <p class="intro">You can use more than one device at the same time. If one breaks, another one keeps your shop open. Let's set up your devices.</p>
-    <figure class="shot"><img src="../img/25-devices.png" alt="Devices settings screen" loading="lazy"><figcaption><b>Devices</b>① Main POS (this device)  ·  ② Customer Display switch (<span class="plan pro">Pro</span> and above)  ·  ③ Disconnect  ·  ④ Note: add devices from the BrewDesk app  ·  (From an earlier version — ② and ③ are now in the device details window that opens when you tap a card)</figcaption></figure>
+    <figure class="shot"><img src="../img/25-devices.png" alt="Devices settings screen" loading="lazy" width="1700" height="1062"><figcaption><b>Devices</b>① Main POS (this device)  ·  ② Customer Display switch (<span class="plan pro">Pro</span> and above)  ·  ③ Disconnect  ·  ④ Note: add devices from the BrewDesk app  ·  (From an earlier version — ② and ③ are now in the device details window that opens when you tap a card)</figcaption></figure>
     <ol class="steps">
       <li>Sign in with the owner's email on the devices that will be your main till and extra tills. Staff Ordering tablets, customer displays, waitlist kiosks and Online Orders devices don't use the owner's email sign-in — you approve them at the main till (<a href="#c14-pair">Add a device to your main till</a>).</li>
       <li>Give each device a job. Pick <b>main till</b> (your number-one device), <b>extra till</b> (a helper device), <b>Staff Ordering</b>, <b>customer display</b> (a screen for customers), <b>waitlist kiosk</b>, or <b>Online Orders</b> (a screen for the online order board).</li>
@@ -67,8 +67,8 @@
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-pair">Add a device to your main till</h3>
     <p class="intro">When you add a staff ordering tablet, a customer display, or a waitlist kiosk (self check-in) screen, your main till finds it for you. There is no code to type and no setting to hunt for. It even works when the shop has no internet.</p>
     <div class="activate"><div class="h">What you need</div><p>The new device must have the <b>BrewDesk app</b> installed (iPad or desktop; the Android app is not available yet), and it must be on the <b>same shop Wi-Fi</b> as your main till. A page opened in a web browser can't be registered as a device — you'll see <b>"Add devices from the BrewDesk app"</b> instead. If the main till itself is open in a browser, the desktop app must be running on that same computer (<a href="#c14-guide">The add-a-device guide &amp; device details</a>).</p></div>
-    <figure class="shot"><img src="../img/62-device-discover.png" alt="Register as a new device screen" loading="lazy"><figcaption><b>New device looking for the Main POS (not found)</b>① "Register as a new device at Main POS" screen  ·  ② Try again  ·  ③ Back to sign in</figcaption></figure>
-    <figure class="shot"><img src="../img/63-pair-approve.png" alt="New device pairing request popup" loading="lazy"><figcaption><b>The "New device pairing request" popup on the main POS (sample screen)</b>① Device name and IP address  ·  ② Device role — pick its job  ·  ③ Deny  ·  ④ Approve</figcaption></figure>
+    <figure class="shot"><img src="../img/62-device-discover.png" alt="Register as a new device screen" loading="lazy" width="1700" height="1062"><figcaption><b>New device looking for the Main POS (not found)</b>① "Register as a new device at Main POS" screen  ·  ② Try again  ·  ③ Back to sign in</figcaption></figure>
+    <figure class="shot"><img src="../img/63-pair-approve.png" alt="New device pairing request popup" loading="lazy" width="1700" height="1062"><figcaption><b>The "New device pairing request" popup on the main POS (sample screen)</b>① Device name and IP address  ·  ② Device role — pick its job  ·  ③ Deny  ·  ④ Approve</figcaption></figure>
     <ol class="steps">
       <li>Open the BrewDesk app on the new device. On the sign-in screen, tap <b>"Register as a new device at Main POS."</b> If the device has no internet, it goes to this screen on its own.</li>
       <li>You'll see <b>"Looking for Main POS..."</b> and then the request is sent automatically. There is nothing more to tap on the new device — just leave it on <b>"Waiting for approval at the Main POS."</b></li>
@@ -88,6 +88,7 @@
       <li>The guide is folded into one line by default. Tap it to open steps 1, 2 and 3. On the main till, the folded line shows the <b>Main POS address</b> (for example 192.168.0.7) on the right, and step 2 has a copy button. If a new device asks for an address, enter this one (usually just the last number).</li>
       <li>At the bottom of the guide you'll see the <b>browser device address</b>. To add a device through a browser, open this address in a browser on the same Wi-Fi.</li>
       <li>Tap a device card to open the <b>device details</b> window. It shows the connection status (<b>Connected</b> or <b>Not connected</b>), <b>Role</b>, <b>Address</b>, <b>App version</b>, <b>Last seen</b> and the date it was <b>Added</b>. At the bottom you can <b>Disconnect</b> it and, for a POS that isn't the main one, make it the main till. This POS's Customer Display switch is in this window too.</li>
+      <li>The device details window has <b>Check</b> and <b>Log</b> tabs at the top (shown to owners and managers only). <b>Check</b> gives a store-check-style summary of the device: <b>Connection</b> (online, and how many drops in the last 24 hours), <b>App version</b>, <b>Link to main POS</b>, <b>Printers</b>, <b>Card terminal</b>, <b>Clock</b>, <b>Table</b> and <b>Orders sent</b>, with the result (<b>Good!</b> or <b>{n} to check</b>) and anything to fix under <b>To do</b>. Tap <b>Check again</b> to re-check. <b>Log</b> loads only when you tap it and shows the connection history and, for a POS, the last 20 card payments taken on that device.</li>
     </ol>
     <div class="tip"><b>If you see "Keep the BrewDesk desktop app running on this computer"</b>, the main till is open in a browser or the desktop app is off. The desktop app has to be running on that same computer for new devices to find this main till and register. Open the desktop app, then check back on this screen.</div>
 
@@ -147,7 +148,7 @@
     <p class="foot">On an iPad or the desktop app the wording is slightly shorter and points you to your BrewDesk account on the web to change your plan — the swap itself works exactly the same.</p>
   </div>
 <div class="endblock"><div class="eb"><h4>Related topics</h4><ul><li><a href="c13.html">22. Device modes &amp; customer display</a></li><li><a href="c11.html">18. QR code ordering</a></li></ul></div><div class="eb"><h4>Need more help?</h4><ul><li><a href="c22.html">27. Troubleshooting &amp; support</a></li><li><a href="c28.html">28. FAQ</a></li><li><a href="c26.html">29. Glossary</a></li></ul><p>You can send a support ticket from the app under Settings › Support.</p></div></div><div class="pager"><a href="c13.html"><small>← Previous</small>22. Device modes &amp; customer display</a><a class="nx" href="c18.html"><small>Next →</small>24. Receipts &amp; printers</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>

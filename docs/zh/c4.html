@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>4. 创建菜单 · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>4. 创建菜单 · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="菜单">☰</button>
@@ -15,10 +15,10 @@
 <a href="c3.html" class=""><span class="num">3</span>设置门店</a>
 <a href="c4.html" class="cur"><span class="num">4</span>创建菜单</a>
 <a class="sub" href="#c4-items"><span class="num">4.1</span>分类与商品</a>
-<a class="sub" href="#c4-salehours"><span class="num">4.2</span>销售时间</a>
-<a class="sub" href="#c4-options"><span class="num">4.3</span>选项组与预设</a>
-<a class="sub" href="#c4-ai"><span class="num">4.4</span>AI 照片与 AI Fill</a>
-<a class="sub" href="#c4-import"><span class="num">4.5</span>导入与导出</a>
+<a class="sub" href="#c4-options"><span class="num">4.2</span>选项组与预设</a>
+<a class="sub" href="#c4-ai"><span class="num">4.3</span>AI 照片与 AI Fill</a>
+<a class="sub" href="#c4-import"><span class="num">4.4</span>导入与导出</a>
+<a class="sub" href="#c4-menuboard"><span class="num">4.5</span>制作菜单牌</a>
 <div class="part">第2部分 · 日常使用</div>
 <a href="c23.html" class=""><span class="num">5</span>员工快速入门</a>
 <a href="c5.html" class=""><span class="num">6</span>点单</a>
@@ -53,19 +53,19 @@
     <p class="intro">菜单就是您所售商品的清单，它会铺满点单界面。下面来添加商品，并把它们分到各个分组中。</p>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c4-items">分类与商品</h3>
-    <figure class="shot"><img src="../img/26-menu-additem.png" alt="Add a menu item" loading="lazy"><figcaption><b>Add a menu item</b>（添加菜单商品）① Add Item（添加商品）  ·  ② 商品详情（名称、价格、分类、照片）  ·  ③ AI Generate 生成照片  ·  ④ Add Category（添加分类）</figcaption></figure>
+    <figure class="shot"><img src="../img/26-menu-additem.png" alt="Add a menu item" loading="lazy" width="1700" height="1062"><figcaption><b>Add a menu item</b>（添加菜单商品）① Add Item（添加商品）  ·  ② 商品详情（名称、价格、分类、照片）  ·  ③ AI Generate 生成照片  ·  ④ Add Category（添加分类）</figcaption></figure>
     <ol class="steps">
       <li>点击左侧边栏的 <b>Manage</b>（管理）› <b>Menu Items</b>（菜单项目）。右上角有 <b>AI Fill</b>（AI 填充）、<b>Export</b>（导出）、<b>Import</b>（导入）、“Move” 和 <b>Add Item</b>（添加商品）按钮；<b>Add Category</b>（添加分类）位于分类标签行的最左侧。</li>
     </ol>
-    <figure class="shot"><img src="../img/84-menu-addcategory.png" alt="Category panel" loading="lazy"><figcaption><b>Category panel</b>（分类面板）① Add Category  ·  ② 输入分类名称  ·  ③ 销售渠道（POS · 店内 QR · 在线）  ·  ④ 关联选项组  ·  ⑤ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/84-menu-addcategory.png" alt="Category panel" loading="lazy" width="1700" height="1062"><figcaption><b>Category panel</b>（分类面板）① Add Category  ·  ② 输入分类名称  ·  ③ 销售渠道（POS · 店内 QR · 在线）  ·  ④ 关联选项组  ·  ⑤ 保存</figcaption></figure>
     <ol class="steps" start="2">
       <li>请先创建分类。点击 <b>Add Category</b>，输入“咖啡”之类的名称并保存。（至少要有一个分类，<b>Add Item</b> 才能使用。）</li>
     </ol>
-    <figure class="shot"><img src="../img/85-menu-itemform.png" alt="Fill in the item" loading="lazy"><figcaption><b>Fill in the item</b>（填写商品信息）① Add Item  ·  ② Item Name（商品名称）  ·  ③ Category（分类）  ·  ④ Price ($)（价格）  ·  ⑤ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/85-menu-itemform.png" alt="Fill in the item" loading="lazy" width="1700" height="1062"><figcaption><b>Fill in the item</b>（填写商品信息）① Add Item  ·  ② Item Name（商品名称）  ·  ③ Category（分类）  ·  ④ Price ($)（价格）  ·  ⑤ 保存</figcaption></figure>
     <ol class="steps" start="3">
       <li>点击 <b>Add Item</b>，侧边会打开一个面板。请填写：Item Name（商品名称）、Description（描述，可选）、Category（分类）、Price（价格）和 Stock Status（库存状态，即 “In Stock” 开关）。</li>
     </ol>
-    <figure class="shot"><img src="../img/86-menu-itemphoto.png" alt="Add an item photo" loading="lazy"><figcaption><b>Add an item photo</b>（添加商品照片）① Light / Dark / Scene（照片背景风格）  ·  ② 上传您自己的照片  ·  ③ AI Generate（AI 生成）  ·  ④ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/86-menu-itemphoto.png" alt="Add an item photo" loading="lazy" width="1700" height="1062"><figcaption><b>Add an item photo</b>（添加商品照片）① Light / Dark / Scene（照片背景风格）  ·  ② 上传您自己的照片  ·  ③ AI Generate（AI 生成）  ·  ④ 保存</figcaption></figure>
     <ol class="steps" start="4">
       <li>添加照片。点击 <b>Upload</b>（上传）使用您自己的图片，或点击 <b>AI Generate</b>（AI 生成）自动生成一张。</li>
       <li>点击 <b>Save</b>（保存），商品就会出现在对应的分类中。</li>
@@ -74,28 +74,17 @@
 
         <div class="tip"><b>首次下单最低数量。</b>在商品编辑面板的 <b>Min. quantity on first order</b> 栏中填入 2–99，该商品第一次加入订单时数量必须不低于此值。留空表示不限制。数量低于最低值时，POS 无法发送到厨房，顾客扫码点单时数量也无法降到最低值以下。</div>
 
-    <h3 style="font-size:16px;margin:22px 0 4px" id="c4-salehours">销售时间</h3>
-    <p class="intro">早餐菜单、欢乐时光这类只在特定时间销售的商品，设置好<b>销售时间</b>后，时间之外会自动隐藏。</p>
-    <div class="activate"><div class="h">在哪里找到</div><p>分类或商品编辑窗口里的<b>销售时间</b>一栏。可选<b>始终销售</b>和<b>指定时间</b>；商品还可以选<b>跟随分类</b>或<b>单独设置</b>。</p></div>
-    <ol class="steps">
-      <li>选择<b>指定时间</b>，再选星期和<b>开始</b>、<b>结束</b>时间。点<b>添加时段</b>可以设置多个时段。</li>
-      <li>如果结束时间早于开始时间，就表示持续到次日该时间（例如 22:00 到 02:00）。</li>
-      <li>保存。商品保持<b>跟随分类</b>时，会直接沿用分类的时间。</li>
-    </ol>
-    <div class="tip"><b>时间之外是什么样？</b>顾客和员工点单设备看不到该商品，主 POS 上显示为灰色的<b>非销售时间</b>。如果在收银台确实要卖，点商品后在“现在不在销售时间内”窗口选<b>本次销售</b>，仅在该订单中销售。员工 PIN 无法批准，需要<b>经理或店主的 PIN</b>。</div>
-    <div class="tip"><b>请先设置门店时区。</b>销售时间以门店时区为准，未设置时区则不会生效。</div>
-
     <h3 style="font-size:16px;margin:22px 0 4px" id="c4-options">选项组与预设</h3>
     <div class="vbox"><p class="vlabel">观看视频</p><div class="vgrid"><div class="vcard" data-vid="07KfSLWp7BA"><a class="vthumb" href="https://www.youtube.com/watch?v=07KfSLWp7BA" target="_blank" rel="noopener" aria-label="播放: 设置菜单选项（杯型、牛奶、加料）"><img src="https://i.ytimg.com/vi/07KfSLWp7BA/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">设置菜单选项（杯型、牛奶、加料）</p></div></div><p class="vlabel" data-for="shorts">短视频</p><div class="vgrid vshorts"><div class="vcard vshort" data-vid="CSOr1nCbUfk"><a class="vthumb" href="https://www.youtube.com/shorts/CSOr1nCbUfk" target="_blank" rel="noopener" aria-label="播放: 每个杯型单独定价"><img src="https://i.ytimg.com/vi/CSOr1nCbUfk/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">每个杯型单独定价</p></div><div class="vcard vshort" data-vid="u9VEpGCeDtQ"><a class="vthumb" href="https://www.youtube.com/shorts/u9VEpGCeDtQ" target="_blank" rel="noopener" aria-label="播放: 让顾客必须选热饮或冰饮"><img src="https://i.ytimg.com/vi/u9VEpGCeDtQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">让顾客必须选热饮或冰饮</p></div><div class="vcard vshort" data-vid="9R6kYO8lSmk"><a class="vthumb" href="https://www.youtube.com/shorts/9R6kYO8lSmk" target="_blank" rel="noopener" aria-label="播放: 一杯饮品加两份浓缩"><img src="https://i.ytimg.com/vi/9R6kYO8lSmk/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">一杯饮品加两份浓缩</p></div><div class="vcard vshort" data-vid="ZzQ7pJwJnnM"><a class="vthumb" href="https://www.youtube.com/shorts/ZzQ7pJwJnnM" target="_blank" rel="noopener" aria-label="播放: 加料：至少选 1 个，最多 3 个"><img src="https://i.ytimg.com/vi/ZzQ7pJwJnnM/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">加料：至少选 1 个，最多 3 个</p></div><div class="vcard vshort" data-vid="I3g07kwrY-0"><a class="vthumb" href="https://www.youtube.com/shorts/I3g07kwrY-0" target="_blank" rel="noopener" aria-label="播放: 一个选项组，用于多款饮品"><img src="https://i.ytimg.com/vi/I3g07kwrY-0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">一个选项组，用于多款饮品</p></div><div class="vcard vshort" data-vid="Dvl5Id3ejwo"><a class="vthumb" href="https://www.youtube.com/shorts/Dvl5Id3ejwo" target="_blank" rel="noopener" aria-label="播放: 直接在菜品里添加选项"><img src="https://i.ytimg.com/vi/Dvl5Id3ejwo/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="vplay" aria-hidden="true"></span></a><p class="vcap">直接在菜品里添加选项</p></div></div></div>
-    <figure class="shot"><img src="../img/87-menu-addongroup.png" alt="Create an add-on group" loading="lazy"><figcaption><b>Create an add-on group</b>（创建选项组）① Add Group（添加选项组）  ·  ② Required（必选，顾客必须选一项）  ·  ③ 选项名称和加价（如燕麦奶 0.5）  ·  ④ Add Choice（添加选项）  ·  ⑤ 保存</figcaption></figure>
-    <figure class="shot"><img src="../img/87b-menu-attach.png" alt="Attach the group to an item" loading="lazy"><figcaption><b>Attach the group to an item</b>（将选项组关联到商品）① 选择商品（Caffè Latte）  ·  ② 该选项组现已列在 Addon Groups 下，REQ 表示必选  ·  ③ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/87-menu-addongroup.png" alt="Create an add-on group" loading="lazy" width="1700" height="1062"><figcaption><b>Create an add-on group</b>（创建选项组）① Add Group（添加选项组）  ·  ② Required（必选，顾客必须选一项）  ·  ③ 选项名称和加价（如燕麦奶 0.5）  ·  ④ Add Choice（添加选项）  ·  ⑤ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/87b-menu-attach.png" alt="Attach the group to an item" loading="lazy" width="1700" height="1062"><figcaption><b>Attach the group to an item</b>（将选项组关联到商品）① 选择商品（Caffè Latte）  ·  ② 该选项组现已列在 Addon Groups 下，REQ 表示必选  ·  ③ 保存</figcaption></figure>
     <ol class="steps">
       <li>想让顾客有更多选择？请在商品面板中关联<b>选项组</b>（如牛奶或杯型）。您可以用 <b>Add Group</b> 创建选项组，选择类型（Single 单选 / Multi 多选 / Quantity 数量），并添加带价格的选项。</li>
     </ol>
     <div class="tip"><b>现成的选项组。</b>不想从零创建选项组？在商品面板中点击 <b>Add from Presets</b> 打开 <b>Preset Library</b>（预设库），里面有适合咖啡馆的 <b>Milk</b>（牛奶）、<b>Size</b>（杯型）、<b>Temperature</b>（温度）和 <b>Sweetness</b>（甜度），以及适合餐厅的 <b>Spice</b>（辣度）、<b>Protein</b>（蛋白质）和 <b>Sides</b>（配菜）等现成选项组。点击一张卡片即可将整个选项组加入您的菜单，加入后会显示 <b>Added</b> 标记。</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c4-ai">AI 照片与 AI Fill</h3>
-    <figure class="shot"><img src="../img/27-ai-fill.png" alt="AI Fill — the whole menu at once" loading="lazy"><figcaption><b>AI Fill — the whole menu at once</b>（AI Fill：一次处理整个菜单）① 处理哪些商品  ·  ② 生成什么内容  ·  ③ 背景风格  ·  ④ Generate（生成）</figcaption></figure>
+    <figure class="shot"><img src="../img/27-ai-fill.png" alt="AI Fill — the whole menu at once" loading="lazy" width="1700" height="1062"><figcaption><b>AI Fill — the whole menu at once</b>（AI Fill：一次处理整个菜单）① 处理哪些商品  ·  ② 生成什么内容  ·  ③ 背景风格  ·  ④ Generate（生成）</figcaption></figure>
     <ol class="steps">
       <li>想要更好看的照片？在商品面板中选择背景风格（Light / Dark / Scene），然后点击 <b>AI Generate</b>。系统会生成 3 张照片，点击您喜欢的那张即可。</li>
     </ol>
@@ -103,16 +92,29 @@
     <div class="brag"><div class="h">值得展示</div><p><b>AI 可以为您写出整份菜单，甚至生成商品照片。</b>让您几秒钟内就拥有一份完整的菜单，而不是面对一片空白。</p></div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c4-import">导入与导出</h3>
-    <figure class="shot"><img src="../img/88-menu-export.png" alt="Export" loading="lazy"><figcaption><b>Export</b>（导出）① Export 标签页  ·  ② 勾选要包含的内容（Menu Items、Addon Groups 等）  ·  ③ Save to Drive（保存到 Drive）  ·  ④ Download（下载）</figcaption></figure>
-    <figure class="shot"><img src="../img/89-menu-import.png" alt="Import" loading="lazy"><figcaption><b>Import</b>（导入）① Import 标签页  ·  ② 选择备份文件  ·  ③ Import</figcaption></figure>
-    <figure class="shot"><img src="../img/90-menu-aiimport.png" alt="AI Import — any file" loading="lazy"><figcaption><b>AI Import — any file</b>（AI 导入：任意文件）① AI Import 标签页  ·  ② 选择文件（电子表格、CSV、PDF 或菜单照片）</figcaption></figure>
+    <figure class="shot"><img src="../img/88-menu-export.png" alt="Export" loading="lazy" width="1700" height="1062"><figcaption><b>Export</b>（导出）① Export 标签页  ·  ② 勾选要包含的内容（Menu Items、Addon Groups 等）  ·  ③ Save to Drive（保存到 Drive）  ·  ④ Download（下载）</figcaption></figure>
+    <figure class="shot"><img src="../img/89-menu-import.png" alt="Import" loading="lazy" width="1700" height="1062"><figcaption><b>Import</b>（导入）① Import 标签页  ·  ② 选择备份文件  ·  ③ Import</figcaption></figure>
+    <figure class="shot"><img src="../img/90-menu-aiimport.png" alt="AI Import — any file" loading="lazy" width="1700" height="1062"><figcaption><b>AI Import — any file</b>（AI 导入：任意文件）① AI Import 标签页  ·  ② 选择文件（电子表格、CSV、PDF 或菜单照片）</figcaption></figure>
     <ol class="steps">
       <li>已经有电子表格形式的菜单？点击 <b>Import</b>（导入）即可一次性全部导入。点击 <b>Export</b>（导出）可将菜单下载为电子表格。</li>
     </ol>
-    <figure class="shot"><img src="../img/91-menu-move.png" alt="Move — reorder" loading="lazy"><figcaption><b>Move — reorder</b>（移动：调整顺序）① 拖动分类标签的 ⋮⋮ 手柄  ·  ② 拖动商品的手柄  ·  ③ 保存</figcaption></figure>
+    <figure class="shot"><img src="../img/91-menu-move.png" alt="Move — reorder" loading="lazy" width="1700" height="1062"><figcaption><b>Move — reorder</b>（移动：调整顺序）① 拖动分类标签的 ⋮⋮ 手柄  ·  ② 拖动商品的手柄  ·  ③ 保存</figcaption></figure>
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c4-menuboard">制作菜单牌</h3>
+    <p>您可以用 POS 菜单制作 A4 菜单牌并打印。名称和价格取自菜单，修改菜单后，菜单牌也会随之更新。</p>
+    <ol class="steps">
+      <li>在 <b>Menu Items</b>（菜单项）中点击右上角的 <b>More</b>（⋯ 更多），再点击列表最上方的 <b>Create menu board</b>（制作菜单牌）。只有 <b>Settings</b>（设置） › <b>Add-ons</b>（附加功能） › <b>Menu Board</b>（菜单牌制作）开启时才会显示此项。该附加功能免费，默认开启。</li>
+      <li>选择模板。列表中有管理员开启的模板，以及本店的「我的背景」。</li>
+      <li>如需使用自己的背景，点击 <b>Create your own</b>（自己制作），再点击 <b>Choose image</b>（选择图片）。请使用 PNG、JPG 或 WebP 文件，不超过 5 MB，A4 竖版比例（例如 2480 × 3508 px）。菜单所在的位置请留空。然后点击 <b>Next · place boxes</b>（下一步 · 摆放区域）。</li>
+      <li>摆放 <b>Page title</b>（页面标题）、<b>Menu area</b>（菜单区）和 <b>Notice</b>（提示文字）区域。拖动区域可移动位置，拖动手柄可调整大小。区域重叠时无法保存。点击 <b>Save · add to my backgrounds</b>（保存 · 加入我的背景）。</li>
+      <li>在上方设置 <b>Language 1 · large</b>（语言1 · 大字）、<b>Language 2 · small</b>（语言2 · 小字）、<b>Title font</b>（标题字体）、<b>Body font</b>（正文字体）和 <b>Show badges</b>（显示徽章）。只有商品有翻译时才会显示语言 2。</li>
+      <li>用 <b>Add page</b>（添加页面）、<b>Copy page</b>（复制页面）、<b>Delete page</b>（删除页面）管理页面。每一页可选择分类（<b>Add category</b>（添加分类））、<b>Layout</b>（显示方式：<b>Gallery</b>（图库）、<b>Magazine</b>（杂志）、<b>Text</b>（文本））和 <b>Columns</b>（列数）。一页放不下时，会出现 <b>Move to next page</b>（移到下一页）。</li>
+      <li>点击 <b>Save</b>（保存）。打印请点击 <b>Print</b>（打印）。需要 PDF 时，点击 <b>Download PDF</b>（下载PDF），在浏览器的打印窗口中选择另存为 PDF。</li>
+    </ol>
+    <div class="tip"><b>我的背景。</b>每家门店最多 5 个。只有店主和经理可以添加或修改。菜单牌正在使用的背景无法删除。修改区域后，使用该背景的其他菜单牌也会一起改变。</div>
+    <div class="tip"><b>纯素和素食标记。</b>商品标记新增了 <b>Vegan</b>（纯素）和 <b>Vegetarian</b>（素食）。它们不能与 <b>Meat</b>（肉类）、<b>Pork</b>（猪肉）、<b>Fish</b>（鱼）或 <b>Crustacean</b>（甲壳类）同时开启，两者也只能选其一。</div>
   </div>
 <div class="endblock"><div class="eb"><h4>相关文档</h4><ul><li><a href="c3.html">3. 设置门店</a></li></ul></div><div class="eb"><h4>还需要帮助吗？</h4><ul><li><a href="c22.html">27. 故障排除与支持</a></li><li><a href="c28.html">28. 常见问题</a></li><li><a href="c26.html">29. 术语表</a></li></ul><p>您可以在应用的“设置 › 支持（Support）”中提交工单。</p></div></div><div class="pager"><a href="c3.html"><small>← 上一页</small>3. 设置门店</a><a class="nx" href="c23.html"><small>下一页 →</small>5. 员工快速入门</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>

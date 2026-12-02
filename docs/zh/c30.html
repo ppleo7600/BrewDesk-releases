@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>7. 刷卡收款准备 · 连接 Stripe · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=187dc506"></head>
+<title>7. 刷卡收款准备 · 连接 Stripe · BrewDesk</title><link rel="icon" type="image/svg+xml" href="../assets/logo.svg"><link rel="stylesheet" href="../assets/manual.css?v=d61a480c"></head>
 <body data-base="">
 <nav class="topnav"><div class="navinner">
 <button class="menubtn" id="menubtn" aria-label="菜单">☰</button>
@@ -72,15 +72,15 @@
     <div class="tip"><b>如果不是负责人本人填写</b>，Stripe 会要求 CEO 或 Director 签署的授权书（Letter of Authority，12 个月内）。老板本人操作最快。</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-steps">②③ 连接</h3>
-    <figure class="shot"><img src="../img/c30-v2-providers.png" alt="Settings Payments 的 Payment providers — Stripe Not connected" loading="lazy"><figcaption><b>Settings › Payments › Payment providers</b> — Stripe 一行显示 <b>Not connected</b>（未连接）</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-providers.png" alt="Settings Payments 的 Payment providers — Stripe Not connected" loading="lazy" width="1568" height="509"><figcaption><b>Settings › Payments › Payment providers</b> — Stripe 一行显示 <b>Not connected</b>（未连接）</figcaption></figure>
     <ol class="steps">
       <li>在主 POS 打开 <code>Settings › Payments</code>，点最下方 <b>Payment providers</b> 中的 <b>Stripe</b> 一行。</li>
     </ol>
-    <figure class="shot"><img src="../img/c30-v2-modal-connect.png" alt="Stripe 窗口 — Connect Stripe 按钮" loading="lazy"><figcaption><b>Stripe 窗口（连接前）</b> — 绿色 <b>Connect Stripe</b> 按钮</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-modal-connect.png" alt="Stripe 窗口 — Connect Stripe 按钮" loading="lazy" width="480" height="406"><figcaption><b>Stripe 窗口（连接前）</b> — 绿色 <b>Connect Stripe</b> 按钮</figcaption></figure>
     <ol class="steps" start="2">
       <li>点 <b>Connect Stripe</b>，打开 Stripe 注册页面。</li>
     </ol>
-    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Stripe 注册首页" loading="lazy"><figcaption><b>Stripe 注册首页</b> ① 已预填老板邮箱的 <b>Email address</b> · ② <b>Continue</b></figcaption></figure>
+    <figure class="shot"><img src="../img/c30-stripe-start.png" alt="Stripe 注册首页" loading="lazy" width="1700" height="1195"><figcaption><b>Stripe 注册首页</b> ① 已预填老板邮箱的 <b>Email address</b> · ② <b>Continue</b></figcaption></figure>
     <ol class="steps" start="3">
       <li>确认 <b>Email address</b> 是老板本人邮箱，点 <b>Continue</b>。输入手机和邮箱收到的验证码。</li>
       <li>按 Stripe 的顺序填写 — <b>UEN 和公司资料</b> → <b>负责人身份验证</b>（Singpass）→ 公司需确认<b>股东和董事</b> → <b>收款账户</b>。</li>
@@ -88,7 +88,7 @@
     </ol>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c30-status">④ 确认已完成</h3>
-    <figure class="shot"><img src="../img/c30-v2-modal-connected.png" alt="Stripe 窗口 — Connected, Charges Enabled, Onboarding Complete" loading="lazy"><figcaption><b>已连接</b> — 上方 <b>Connected</b> · <b>Charges</b> <b>Enabled</b> · <b>Onboarding</b> <b>Complete</b>（账户号码为示例）</figcaption></figure>
+    <figure class="shot"><img src="../img/c30-v2-modal-connected.png" alt="Stripe 窗口 — Connected, Charges Enabled, Onboarding Complete" loading="lazy" width="480" height="506"><figcaption><b>已连接</b> — 上方 <b>Connected</b> · <b>Charges</b> <b>Enabled</b> · <b>Onboarding</b> <b>Complete</b>（账户号码为示例）</figcaption></figure>
     <ul>
       <li>Stripe 一行显示 <b>Connected</b>（已连接）即完成。门店邮箱会收到一次 <b>Stripe connected</b> 邮件。此窗口中的 <b>Charges</b> 表示“可以收款”，不是手续费。</li>
       <li>仍显示 <b>Not connected</b>：尚未完成，或 Stripe 正在审核。请看下方<a href="#c30-stuck">遇到问题时</a>。</li>
@@ -137,7 +137,7 @@
     <p>在 Stripe 窗口下方点 <b>Disconnect</b> 并确认后，Stripe 连接账户会被删除，Stripe 刷卡和扫码收款立即停止（现金和记录用刷卡不受影响），老板 App 会收到付款提醒。只有在国家设置错误需要重新连接时，且在非营业时间才这样做。</p>
   </div>
 <div class="endblock"><div class="eb"><h4>相关文档</h4><ul><li><a href="c11.html">18. 二维码点单</a></li><li><a href="c24.html">21. 设备与网络</a></li><li><a href="c7.html">8. 收款</a></li></ul></div><div class="eb"><h4>还需要帮助吗？</h4><ul><li><a href="c22.html">27. 故障排除与支持</a></li><li><a href="c28.html">28. 常见问题</a></li><li><a href="c26.html">29. 术语表</a></li></ul><p>您可以在应用的“设置 › 支持（Support）”中提交工单。</p></div></div><div class="pager"><a href="c5.html"><small>← 上一页</small>6. 点单</a><a class="nx" href="c7.html"><small>下一页 →</small>8. 收款</a></div></div></div></div>
-<script src="../assets/search.js?v=187dc506"></script>
-<script src="../assets/videos.js?v=187dc506"></script>
+<script src="../assets/search.js?v=d61a480c"></script>
+<script src="../assets/videos.js?v=d61a480c"></script>
 
 </body></html>
