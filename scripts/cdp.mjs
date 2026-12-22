@@ -12,7 +12,8 @@ const send = (method, params) => new Promise((ok) => {
   ws.addEventListener('message', (e) => { const m = JSON.parse(e.data); if (m.id === n) ok(m.result); });
   ws.send(JSON.stringify({ id: n, method, params }));
 });
-const js = async (expression) => (await send('Runtime.evaluate', { expression, returnByValue: true })).result.value;
+const js = async (expression) => (await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true })).result.value;
+console.log('server', await js("fetch('/api/version').then(r=>r.json()).then(v=>v.version+' '+String(v.sha).slice(0,9)).catch(e=>'error '+e.message)"));
 if (mode === 'mark') await js("localStorage.setItem('ci_marker','1')");
 if (mode === 'check') {
   const kept = (await js("localStorage.getItem('ci_marker')")) === '1';

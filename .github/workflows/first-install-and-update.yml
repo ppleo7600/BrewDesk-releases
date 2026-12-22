@@ -1,0 +1,56 @@
+name: First install and self-update test
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: 'all, windows-update, windows-first, mac-update, android-first', required: false, default: all }
+permissions:
+  contents: read
+jobs:
+  windows-update:
+    if: inputs.only == 'all' || inputs.only == 'windows-update'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - shell: pwsh
+        run: ./scripts/windows-autoupdate.ps1
+      - { name: Print, if: always(), shell: bash, run: bash scripts/print-results.sh }
+  windows-first:
+    if: inputs.only == 'all' || inputs.only == 'windows-first'
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: ./scripts/windows-first-install.ps1
+      - { name: Print, if: always(), shell: bash, run: bash scripts/print-results.sh }
+  mac-update:
+    if: inputs.only == 'all' || inputs.only == 'mac-update'
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: bash scripts/mac-autoupdate.sh
+      - { name: Print, if: always(), run: bash scripts/print-results.sh }
+  android-first:
+    if: inputs.only == 'all' || inputs.only == 'android-first'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: default
+          arch: x86_64
+          profile: pixel_c
+          script: bash scripts/android-first-install.sh
+      - { name: Print, if: always(), run: bash scripts/print-results.sh }
