@@ -31,6 +31,9 @@ for i in $(seq 60); do
   [ "$(ver)" = 1.0.56 ] && $run && { done_=true; break; }
 done
 sleep 40; shot after-update
+log "windows 40s after update:"; swift scripts/mac-windows.swift | tee -a out/result.txt
+open -a "$APP"; sleep 8; shot after-activate
+log "windows after clicking the app:"; swift scripts/mac-windows.swift | tee -a out/result.txt
 log "self-update done: $done_"
 stop
 "$BIN" --remote-debugging-port=9222 >/dev/null 2>&1 &
