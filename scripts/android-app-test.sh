@@ -16,6 +16,7 @@ run() {
   adb exec-out screencap -p > "out/$1.png"
   adb shell pidof $PKG >/dev/null || { echo "$1: app is not running"; adb logcat -d > "out/$1-log.txt"; exit 1; }
 }
+adb shell settings put secure immersive_mode_confirmations confirmed
 adb install "dl/$OLD_TAG.apk"
 run 1-old; before=$(installed); echo "old $(ver)" | tee out/result.txt
 adb root; adb wait-for-device
