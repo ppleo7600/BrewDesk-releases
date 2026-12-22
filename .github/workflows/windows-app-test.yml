@@ -1,0 +1,25 @@
+name: Windows app install and update test
+on:
+  workflow_dispatch:
+    inputs:
+      new_tag: { description: 'release tag to test (e.g. v1.0.56)', required: true }
+      old_tag: { description: 'previous tag for update test (empty = fresh install only)', required: false, default: '' }
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      NEW_TAG: ${{ inputs.new_tag }}
+      OLD_TAG: ${{ inputs.old_tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Install, launch, update, capture
+        shell: pwsh
+        run: ./scripts/windows-app-test.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: windows-shots, path: out/, retention-days: 7 }
