@@ -30,6 +30,7 @@
 <a href="c6.html" class=""><span class="num">16</span>예약 &amp; 스케줄러</a>
 <a href="c10.html" class="cur"><span class="num">17</span>고객 &amp; 단골 혜택</a>
 <a class="sub" href="#c10-loyalty"><span class="num">17.1</span>스탬프 적립 설정</a>
+<a class="sub" href="#c10-loyalty-points"><span class="num">17.2</span>스탬프 대신 포인트</a>
 <a href="c11.html" class=""><span class="num">18</span>QR 코드 주문</a>
 <a href="c12.html" class=""><span class="num">19</span>고객에게 메시지 보내기</a>
 <a href="c19.html" class=""><span class="num">20</span>백업</a>
@@ -68,12 +69,22 @@
     <ol class="steps">
       <li><b>설정하기.</b> <code>Settings › Add-ons</code>에서 <b>Loyalty / Stamps</b> 카드의 스위치를 <b>ON</b>으로 켠 뒤, 카드의 <b>Settings</b> 버튼을 누릅니다. <b>Loyalty</b> 화면이 열리며 탭이 두 개 있습니다: <b>Overview</b>와 <b>Settings</b>. 스탬프 개수와 보상은 <b>Settings</b> 탭에서 정합니다.</li>
       <li>몇 개의 스탬프로 보상을 받을지 선택합니다(<b>Stamps Required</b>, 예: 10개).</li>
-      <li>보상을 선택하고 — <b>Free Item</b>(무료 상품) 또는 <b>"% Discount"</b>(% 할인) — 이름을 붙입니다.</li>
-      <li>보상이 유지될 기간을 선택한 뒤 <b>Save</b>를 탭합니다.</li>
+      <li>보상을 선택하고 — <b>Free Item</b>(무료 상품), <b>"% Discount"</b>(% 할인) 또는 <b>Amount off</b>(금액 할인, 예: 5,000원 할인) — 이름을 붙입니다.</li>
+      <li><b>Reward expiry</b>(보상 유효기간)에서 보상이 유효한 일수를 고르거나 <b>No expiry</b>(만료 없음)를 선택한 뒤 <b>Save</b>를 탭합니다.</li>
       <li><b>고객이 스탬프를 받는 방법:</b> 주문을 받을 때 <b>Link Customer</b>(고객 연결)를 탭해 고객을 선택해 주세요(또는 추가). 주문이 결제되면 스탬프가 적립됩니다.</li>
       <li><b>보상 사용:</b> 스탬프가 충분히 모이면 다음 주문에 보상이 나타납니다 — <b>Use Reward</b>(보상 사용)를 탭해 계산서에서 차감해 주세요.</li>
     </ol>
     <div class="tip"><b>먼저 켜 주세요:</b> 단골 혜택은 <b>CRM/Customers</b> 애드온이 먼저 켜져 있어야 합니다(위 박스에 안내되어 있습니다 — 안내창이 나타나면 <b>Enable Both</b>를 눌러 주세요).</div>
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c10-loyalty-points">스탬프 대신 포인트</h3>
+    <p class="intro">방문 횟수보다 쓴 금액에 보상하고 싶으신가요? <b>Settings</b> 탭의 <b>How customers earn</b>(적립 방식)에서 <b>Stamps per visit</b>(방문마다 스탬프) 대신 <b>Points per spend</b>(금액마다 포인트)를 선택해 주세요.</p>
+    <ol class="steps">
+      <li><b>1 point for every</b>(얼마마다 1점)에 고객이 얼마를 쓰면 1점을 받을지 정합니다. 할인 뒤, 세금 제외 금액으로 셉니다.</li>
+      <li><b>Points for a reward</b>(보상에 필요한 점수, 1~100,000)를 정합니다. 대략 얼마를 쓰면 보상인지 화면에 함께 보입니다. 이어서 위와 같이 보상을 고르고 <b>Save</b>를 탭해 주세요.</li>
+      <li>주문을 받을 때 <b>Earn points</b>(포인트 적립)를 탭해 고객을 선택합니다(또는 <b>Register new customer</b>로 등록). 결제가 끝나면 포인트가 쌓이고, 결제 완료 화면에 예를 들어 <b>+15점 · 지금 75점</b>처럼 표시됩니다.</li>
+      <li>포인트가 충분히 모이면 다음 주문에 <b>Reward ready</b>(보상 준비됨)가 나타납니다. <b>Use reward</b>(보상 쓰기)를 탭해 계산서에서 차감해 주세요.</li>
+    </ol>
+    <div class="tip"><b>스탬프와 포인트를 바꾸면 고객이 가진 것도 옮겨집니다.</b> 저장하면 지금의 스탬프가 같은 비율로 포인트로 바뀌고(예: 10개 중 7개 → 100점 중 70점), 반대로 바꾸면 포인트가 스탬프로 바뀝니다(올림). 포인트 방식 매장의 고객에게는 WhatsApp 스탬프 적립 알림이 나가지 않습니다.</div>
+    <div class="tip"><b>보상에 최소 주문 금액을 정할 수 있습니다.</b> <b>More settings</b>(자세히)의 <b>Minimum order to use a reward</b>(보상을 쓸 수 있는 최소 주문 금액)는 금액을 넣기 전까지 <b>No minimum</b>(제한 없음)입니다. 할인 전 메뉴 금액을 기준으로 하며 세금과 봉사료는 넣지 않습니다. 주문이 기준에 못 미치면 <b>Use reward</b>가 잠기고 "○○ 이상부터 쓸 수 있어요"라고 표시됩니다. 무료 상품 보상은 그 상품이 주문에 있어야 쓸 수 있습니다.</div>
   </div>
 <div class="endblock"><div class="eb"><h4>관련 문서</h4><ul><li><a href="c6.html">16. 예약 &amp; 스케줄러</a></li><li><a href="c11.html">18. QR 코드 주문</a></li></ul></div><div class="eb"><h4>도움이 더 필요하신가요?</h4><ul><li><a href="c22.html">27. 문제 해결 &amp; 지원</a></li><li><a href="c28.html">28. 자주 묻는 질문</a></li><li><a href="c26.html">29. 용어집</a></li></ul><p>앱 설정 › 지원(Support)에서 문의 티켓을 보낼 수 있습니다.</p></div></div><div class="pager"><a href="c6.html"><small>← 이전</small>16. 예약 &amp; 스케줄러</a><a class="nx" href="c11.html"><small>다음 →</small>18. QR 코드 주문</a></div></div></div></div>
 <script src="../assets/search.js?v=d61a480c"></script>

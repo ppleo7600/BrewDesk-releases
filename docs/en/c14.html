@@ -40,7 +40,8 @@
 <a class="sub" href="#c14-guide"><span class="num">23.2</span>The add-a-device guide &amp; device details</a>
 <a class="sub" href="#c14-role"><span class="num">23.3</span>Change a device&#x27;s job &amp; check the link</a>
 <a class="sub" href="#c14-android"><span class="num">23.4</span>Using an Android tablet for table ordering, staff ordering or a customer screen (coming soon)</a>
-<a class="sub" href="#c14-limit"><span class="num">23.5</span>When you hit the device limit</a>
+<a class="sub" href="#c14-cleanup"><span class="num">23.5</span>Clearing old orders (storage)</a>
+<a class="sub" href="#c14-limit"><span class="num">23.6</span>When you hit the device limit</a>
 <a href="c18.html" class=""><span class="num">24</span>Receipts &amp; printers</a>
 <a href="c27.html" class=""><span class="num">25</span>Going live</a>
 <a href="c25.html" class=""><span class="num">26</span>Installation checklist</a>
@@ -79,7 +80,7 @@
     </ol>
     <div class="tip"><b>You choose the job, not the new device.</b> A new device can't tell your till "I'm a staff ordering tablet." Only the person standing at the main till picks the job — so a tablet someone quietly plugs in can't decide for itself what it's allowed to do.</div>
     <div class="tip"><b>This never makes a main till.</b> Your main till is always set up by signing in with your email, and BrewDesk emails you a code to confirm when you change it. Extra tills (Sub POS) are also registered by signing in with email and confirming a code.</div>
-    <div class="tip"><b>Says "Couldn't find the Main POS"?</b> Usually the two devices are on different Wi-Fi. Connect to the <b>shop Wi-Fi</b> — not guest Wi-Fi and not a phone hotspot — then tap <b>Try again</b>. If the popup sits too long you'll see <b>Request expired</b>; just start again from the new device.</div>
+    <div class="tip"><b>Says "Couldn't find the Main POS"?</b> Usually the two devices are on different Wi-Fi. Connect to the <b>shop Wi-Fi</b> — not guest Wi-Fi and not a phone hotspot — then tap <b>Try again</b>. If the popup sits too long you'll see <b>Request expired</b>; just start again from the new device. If you opened BrewDesk in a web browser, an <b>Open at store address</b> button may also appear. A web app can't reach the main till directly, so use this button to open BrewDesk at your store address and sign in there. It only shows when the main till's address is known.</div>
     <p class="foot">On the main till, <code>Settings › Devices</code> now shows a <b>How to add a device</b> guide instead of register buttons — registering always starts on the new device.</p>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-guide">The add-a-device guide &amp; device details</h3>
@@ -128,9 +129,20 @@
         <li><b>Couldn't find the Main POS</b> &mdash; make sure the tablet is not on guest Wi-Fi or a phone hotspot. Connect it to the same <b>store Wi-Fi</b> as the Main POS, make sure the Main POS app is running, and tap <b>Try again</b>.</li>
         <li><b>No approval popup</b> &mdash; look for the <b>(N) device(s) waiting for approval</b> banner on the Main POS. If it is not there, tap <b>Send request again</b> on the tablet. A request can be lost if the Main POS was updating or has just restarted. Requests expire after 2 minutes; if you see <b>Request expired</b>, try again.</li>
         <li><b>Couldn't complete registration</b> &mdash; start over from the beginning.</li>
+        <li><b>A connection message on the table-order screen</b> &mdash; if you see <b>This device was removed from the store</b> or <b>This device isn't registered on the Main POS</b>, register the device again. If you see <b>The Main POS isn't ready yet</b>, open the Main POS, sign in and try again. Give the <b>Support code</b> shown on the screen to support — it helps them find the cause.</li>
         <li><b>Weak Wi-Fi</b> &mdash; if the connection drops or is slow near the tables, move the router closer or add an access point. Tell your installer or distributor.</li>
         <li><b>Only one tablet never connects</b> &mdash; the antivirus on the Main POS computer may be blocking that tablet. Contact your installer or distributor.</li>
       </ul></div>
+
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c14-cleanup">Clearing old orders (storage)</h3>
+    <p class="intro">Old order copies can slow a register down over time, so after closing BrewDesk removes copies of finished orders older than <b>15 days</b>. Your sales records stay on the server; pick an older date in Payment History or Reports and it is loaded from there.</p>
+    <ol class="steps">
+      <li><b>Clean up now</b> — tap <b>"Clean up now"</b> in the profile menu, just above the power buttons, or in <code>Settings › Devices</code>: open the card of the device you are using and tap it under <b>Storage</b>.</li>
+      <li>On a <b>desktop register</b>, confirming quit, restart or shut down cleans up first and then closes. iPad, Android and web clean up after closing, with "Clean up now", or on the next start.</li>
+      <li><b>Other devices</b> — on the main register, <b>"Clean up all"</b> next to the <b>POS Terminals</b> heading in <code>Settings › Devices</code> asks connected sub registers to clean up. Open a device card to see its cleanup status and <b>"Clean up"</b> button. A device that was off does it when it next connects. Staff ordering devices clean up on their own.</li>
+      <li>An amber <b>⚠</b> means no successful cleanup in 7 days, the last one failed, many old orders or a lot of storage are in use, or there are unsent orders.</li>
+    </ol>
+    <div class="tip">Unsent orders, pending refunds and payments from days you have not closed are never removed. Without internet nothing is removed, and today's orders and payments work as usual. Viewing, reprinting or refunding orders older than 15 days needs internet.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-limit">When you hit the device limit</h3>
     <p class="intro">Your plan includes a certain number of tills and customer displays. When you reach that number, BrewDesk doesn't just refuse — it offers you a straight swap of one device for another.</p>

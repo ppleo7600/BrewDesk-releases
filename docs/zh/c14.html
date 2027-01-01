@@ -40,7 +40,8 @@
 <a class="sub" href="#c14-guide"><span class="num">23.2</span>添加设备指南与设备详情</a>
 <a class="sub" href="#c14-role"><span class="num">23.3</span>更改设备用途并检查连接</a>
 <a class="sub" href="#c14-android"><span class="num">23.4</span>将安卓平板用作桌台点餐、员工点餐或顾客屏幕（即将推出）</a>
-<a class="sub" href="#c14-limit"><span class="num">23.5</span>达到设备数量上限时</a>
+<a class="sub" href="#c14-cleanup"><span class="num">23.5</span>清理旧订单(存储空间)</a>
+<a class="sub" href="#c14-limit"><span class="num">23.6</span>达到设备数量上限时</a>
 <a href="c18.html" class=""><span class="num">24</span>小票与打印机</a>
 <a href="c27.html" class=""><span class="num">25</span>正式营业</a>
 <a href="c25.html" class=""><span class="num">26</span>安装检查清单</a>
@@ -79,7 +80,7 @@
     </ol>
     <div class="tip"><b>由您决定设备用途，而不是新设备。</b>新设备无法对您的收银机声明“我是员工点单平板”。只有站在主收银台前的人才能选择设备用途——所以，被人悄悄接入的平板无法自行决定自己能做什么。</div>
     <div class="tip"><b>这样永远不会生成主收银台。</b>主收银台始终通过邮箱登录来设置，更改时 BrewDesk 会通过邮件发送验证码供您确认。副收银机（Sub POS）同样通过邮箱登录并确认验证码来注册。</div>
-    <div class="tip"><b>提示“Couldn't find the Main POS”？</b>通常是两台设备连接了不同的 Wi-Fi。请连接<b>门店 Wi-Fi</b>——不要使用访客 Wi-Fi，也不要使用手机热点——然后点击 <b>Try again</b>。如果弹窗停留时间过长，您会看到 <b>Request expired</b>（请求已过期）；只需从新设备重新开始即可。</div>
+    <div class="tip"><b>提示“Couldn't find the Main POS”？</b>通常是两台设备连接了不同的 Wi-Fi。请连接<b>门店 Wi-Fi</b>——不要使用访客 Wi-Fi，也不要使用手机热点——然后点击 <b>Try again</b>。如果弹窗停留时间过长，您会看到 <b>Request expired</b>（请求已过期）；只需从新设备重新开始即可。如果您是在网页浏览器（网页版）中打开的，可能还会出现 <b>Open at store address</b>（用门店地址打开）按钮。网页版无法直接连接主收银台，请用这个按钮以门店地址打开，并在该页面登录。只有在能获知主收银台地址时才会显示。</div>
     <p class="foot">在主收银台上，<code>Settings › Devices</code> 现在显示的是 <b>How to add a device</b>（如何添加设备）指南，而不是注册按钮——注册始终从新设备开始。</p>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-guide">添加设备指南与设备详情</h3>
@@ -128,9 +129,20 @@
         <li><b>“Couldn't find the Main POS”</b> &mdash; 确认平板没有连接访客 Wi-Fi 或手机热点，改连与主收银台相同的<b>门店 Wi-Fi</b>，确认主收银台应用已运行，然后点击<b>“Try again”</b>。</li>
         <li><b>没有批准弹窗</b> &mdash; 查看主收银台顶部是否有<b>“(N) device(s) waiting for approval”</b>横幅；没有的话在平板上点击<b>“Send request again”</b>。主收银台正在更新或刚重启时，请求可能丢失。请求 2 分钟后过期，看到<b>“Request expired”</b>请重试。</li>
         <li><b>“Couldn't complete registration”</b> &mdash; 请从头重新操作。</li>
+        <li><b>桌台点单界面出现连接提示</b> &mdash; 如果显示<b>“This device was removed from the store”</b>（该设备已从门店移除）或<b>“This device isn't registered on the Main POS”</b>（该设备未在主收银台登记），请重新登记该设备。如果显示<b>“The Main POS isn't ready yet”</b>（主收银台尚未就绪），请打开主收银台并登录后再试。请把屏幕上显示的<b>支持代码</b>（Support code）告知支持团队，有助于查明原因。</li>
         <li><b>Wi-Fi 信号弱</b> &mdash; 桌台附近经常断线或很慢时，可能需要把路由器移近或增加无线接入点（AP）。请告知安装人员或经销商。</li>
         <li><b>只有一台平板一直连不上</b> &mdash; 可能是主收银台电脑上的杀毒软件拦截了该平板。请联系安装人员或经销商。</li>
       </ul></div>
+
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c14-cleanup">清理旧订单(存储空间)</h3>
+    <p class="intro">旧订单副本越积越多会让收银机变慢，因此 BrewDesk 会在日结后删除超过 <b>15 天</b>的已完成订单副本。销售记录仍保存在服务器上；在付款记录或报表中选择更早的日期即可从服务器读取。</p>
+    <ol class="steps">
+      <li><b>立即清理</b> — 在个人菜单中电源按钮正上方点按<b>“立即清理”</b>，或在<code>设置 › 设备</code>中点按<b>当前使用设备的卡片</b>，在<b>存储空间</b>中点按。</li>
+      <li><b>桌面收银机</b>在确认退出、重启或关机后会先清理，完成后再关闭。iPad、Android 和网页版在日结后、点按“立即清理”时或下次启动时清理。</li>
+      <li><b>其他设备</b> — 在主收银机的<code>设置 › 设备</code>中，点按 <b>POS 终端</b>标题旁的<b>“全部清理”</b>，已连接的副收银机会进行清理。点按设备卡片可查看该设备的清理状态并使用<b>“清理”</b>按钮。关机的设备在下次连接时执行。员工点单设备会自行清理。</li>
+      <li>黄色 <b>⚠</b> 表示超过 7 天未成功清理、上次清理失败、旧订单或占用空间较多，或有未发送的订单。</li>
+    </ol>
+    <div class="tip">未发送的订单、待处理的退款和未日结日期的付款绝不会删除。没有网络时不会删除任何内容，当天的点单和收款照常。查看、重印或退款超过 15 天的订单需要网络。</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-limit">达到设备数量上限时</h3>
     <p class="intro">您的套餐包含一定数量的收银机和顾客显示屏。达到这个数量后，BrewDesk 不会直接拒绝，而是为您提供用一台设备替换另一台设备的选项。</p>

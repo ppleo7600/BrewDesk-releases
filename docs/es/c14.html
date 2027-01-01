@@ -39,7 +39,8 @@
 <a class="sub" href="#c14-pair"><span class="num">23.1</span>Agregar un dispositivo a la caja principal</a>
 <a class="sub" href="#c14-role"><span class="num">23.2</span>Cambiar la función de un dispositivo y comprobar la conexión</a>
 <a class="sub" href="#c14-android"><span class="num">23.3</span>Usar una tableta Android para pedidos en mesa, pedidos del personal o una pantalla para clientes (próximamente)</a>
-<a class="sub" href="#c14-limit"><span class="num">23.4</span>Cuando llega al límite de dispositivos</a>
+<a class="sub" href="#c14-cleanup"><span class="num">23.4</span>Limpiar pedidos antiguos (almacenamiento)</a>
+<a class="sub" href="#c14-limit"><span class="num">23.5</span>Cuando llega al límite de dispositivos</a>
 <a href="c18.html" class=""><span class="num">24</span>Recibos e impresoras</a>
 <a href="c27.html" class=""><span class="num">25</span>Puesta en marcha</a>
 <a href="c25.html" class=""><span class="num">26</span>Lista de verificación de instalación</a>
@@ -119,6 +120,16 @@
         <li><b>Wi-Fi débil</b> &mdash; si la conexión se corta o es lenta cerca de las mesas, acerque el router o agregue un punto de acceso. Avise a su instalador o distribuidor.</li>
         <li><b>Solo una tableta nunca se conecta</b> &mdash; es posible que el antivirus de la computadora de la caja principal esté bloqueando esa tableta. Contacte con su instalador o distribuidor.</li>
       </ul></div>
+
+    <h3 style="font-size:16px;margin:22px 0 4px" id="c14-cleanup">Limpiar pedidos antiguos (almacenamiento)</h3>
+    <p class="intro">Las copias de pedidos antiguos pueden volver lenta la caja, así que después del cierre BrewDesk elimina las copias de pedidos terminados con más de <b>15 días</b>. Tus ventas siguen en el servidor; al elegir una fecha anterior en el historial de pagos o en los informes se cargan desde allí.</p>
+    <ol class="steps">
+      <li><b>Limpiar ahora</b> — toca <b>"Limpiar ahora"</b> en el menú de perfil, justo encima de los botones de apagado, o en <code>Ajustes › Dispositivos</code>, en <b>Almacenamiento</b>.</li>
+      <li>En una <b>caja de escritorio</b>, al confirmar salir, reiniciar o apagar primero se limpia y luego se cierra. iPad, Android y web limpian después del cierre, con "Limpiar ahora" o en el siguiente inicio.</li>
+      <li><b>Otros dispositivos</b> — <b>"Limpiar todos"</b> en <b>Almacenamiento</b> de la caja principal pide a las cajas secundarias conectadas que limpien. Un dispositivo apagado lo hace al volver a conectarse. Los dispositivos de pedidos del personal se limpian solos.</li>
+      <li>Un <b>⚠</b> ámbar indica que no hubo una limpieza correcta en 7 días, que la última falló, que hay muchos pedidos antiguos o mucho espacio ocupado, o que hay pedidos sin enviar.</li>
+    </ol>
+    <div class="tip">Nunca se eliminan pedidos sin enviar, reembolsos pendientes ni pagos de días sin cerrar. Sin internet no se elimina nada, y los pedidos y pagos del día funcionan con normalidad. Ver, reimprimir o reembolsar pedidos de más de 15 días requiere internet.</div>
 
     <h3 style="font-size:16px;margin:22px 0 4px" id="c14-limit">Cuando llega al límite de dispositivos</h3>
     <p class="intro">Su plan incluye un número determinado de cajas y pantallas para clientes. Cuando llega a ese número, BrewDesk no se limita a rechazarlo: le ofrece cambiar directamente un dispositivo por otro.</p>
